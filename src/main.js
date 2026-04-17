@@ -1,5 +1,5 @@
 const app = require("./app")
 
-app.listen(3000, () => {
-    console.log("Teste de servidor => http://localhost:3000")
+app.listen(3050, () => {
+    console.log("Teste de servidor => http://localhost:3050")
 })

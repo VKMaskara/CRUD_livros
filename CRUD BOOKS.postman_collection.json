@@ -1,0 +1,104 @@
+{
+  "info": {
+    "_postman_id": "28834118-dbfc-44a6-ac10-1150fdcf88cb",
+    "name": "CRUD BOOKS",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "49988364",
+    "_collection_link": "https://go.postman.co/collection/49988364-28834118-dbfc-44a6-ac10-1150fdcf88cb?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "Listar livros",
+      "request": {
+        "method": "GET",
+        "header": []
+      },
+      "response": []
+    },
+    {
+      "name": "Buscar por id",
+      "request": {
+        "method": "GET",
+        "header": []
+      },
+      "response": []
+    },
+    {
+      "name": "Adicionar livro",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"title\": \"Viagem ao Centro da Terra\",\r\n    \"author\": \"Jules Verne\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:3050/books",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3050",
+          "path": [
+            "books"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Atualizar",
+      "request": {
+        "method": "PUT",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"title\": \"\",\r\n    \"author\": \"Machado de teste\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:3050/books/2",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3050",
+          "path": [
+            "books",
+            "2"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Deletar livro",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:3050/books/2",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3050",
+          "path": [
+            "books",
+            "2"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}
